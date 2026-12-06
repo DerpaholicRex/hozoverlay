@@ -418,6 +418,14 @@ class ConfigRaw extends Component {
               value={config.zoom}
               onChange={this.handleConfig}
             />
+            <input
+              type="text"
+              id="zoomCustom"
+              name="zoom"
+              value={config.zoom}
+              placeholder="e.g. 1.25"
+              onChange={this.handleConfig}
+            />
           </fieldset>
           <button type="submit" className="reset">
             <span>
